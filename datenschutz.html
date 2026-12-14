@@ -11,12 +11,12 @@
 <p class="nav"><a href="index.html">Poker Intelligenz</a> · <a href="support.html">Hilfe</a> · <a href="#english">English</a></p>
 
 <h1>Datenschutzerklärung</h1>
-<p class="stand">Stand: 6. Dezember 2026 · gilt für die iPhone-App „Poker Intelligenz“</p>
+<p class="stand">Stand: 14. Dezember 2026 · gilt für die iPhone-App „Poker Intelligenz“</p>
 
 <h2>Kurz gesagt</h2>
 <ul>
   <li>Kein Konto, keine Werbung, kein Tracking, keine Analyse-Dienste.</li>
-  <li>Training, Fortschritt und Einstellungen bleiben auf deinem iPhone.</li>
+  <li>Training, Fortschritt, notierte Hände und Einstellungen bleiben auf deinem iPhone.</li>
   <li>Nur wenn du den Solver nutzt, schickt die App die Pokersituation an unseren Server. Dazu kommt
     eine zufällige Kennung der Installation, damit der Server sich vor Überlastung schützen kann.</li>
   <li>Kennung und Internetadresse liegen auf dem Server nur im Arbeitsspeicher und sind spätestens eine
@@ -27,8 +27,8 @@
 <p>Norbert Homburg<br>Dodeshausweg 19<br>49099 Osnabrück, Deutschland<br>E-Mail: pokerintelligenz@gmail.com</p>
 
 <h2>Was auf deinem iPhone gespeichert wird</h2>
-<p>Die App speichert deine Einstellungen, deinen Trainingsfortschritt und die Hände zum Wiederholen
-nur lokal auf dem Gerät. Wir haben darauf keinen Zugriff. Wenn du die App löschst, sind diese Daten weg.
+<p>Die App speichert deine Einstellungen, deinen Trainingsfortschritt, die Hände zum Wiederholen und
+unter „Sessions“ deine notierten Hände mit Buy-in und Auszahlung nur lokal auf dem Gerät. Wir haben darauf keinen Zugriff. Wenn du die App löschst, sind diese Daten weg.
 Rechner, Trainer und Lernkarten funktionieren ganz ohne Internet.</p>
 
 <h2>Was beim Solver an den Server geht</h2>
@@ -46,9 +46,13 @@ und schickt sie nicht.</p>
 
 <h2>Wofür der Server diese Daten nutzt</h2>
 <ul>
-  <li><b>Die Pokersituation</b> nur, um die Antwort zu berechnen. Fertige Lösungen behält der Server eine
-    Zeit lang im Arbeitsspeicher, damit dieselbe Situation beim nächsten Mal sofort beantwortet wird. Diese
-    Lösungen enthalten weder Kennung noch Internetadresse.</li>
+  <li><b>Die Pokersituation</b> nur, um die Antwort zu berechnen. Fertige Lösungen behält der Server, damit
+    dieselbe Situation beim nächsten Mal sofort beantwortet wird: Turn und River eine Zeit lang im
+    Arbeitsspeicher, Flops dauerhaft als Teil einer Flop-Bibliothek. Eine gespeicherte Lösung enthält
+    Positionen, Board, Pot und Stack sowie die Strategie für alle Hände, aber weder deine Karten noch
+    Kennung oder Internetadresse. Sie lässt sich keiner Person zuordnen.</li>
+  <li>Im Protokoll des Servers stehen zu jeder Rechnung Positionen und Board, ohne deine Karten, ohne
+    Kennung und ohne Internetadresse. Ältere Einträge werden laufend überschrieben.</li>
   <li><b>Kennung und Internetadresse</b> nur, um zu zählen, wie viele Rechnungen in der letzten Stunde
     angefragt wurden. So kann eine einzelne Installation oder Adresse den Server nicht überlasten.</li>
 </ul>
@@ -90,12 +94,12 @@ uns in der Regel keine Daten über dich vor. Schreib uns trotzdem gern an die ob
 <hr>
 
 <h1 id="english">Privacy Policy</h1>
-<p class="stand">Last updated: 6 December 2026 · applies to the iPhone app “Poker Intelligence”</p>
+<p class="stand">Last updated: 14 December 2026 · applies to the iPhone app “Poker Intelligence”</p>
 
 <h2>In short</h2>
 <ul>
   <li>No account, no ads, no tracking, no analytics services.</li>
-  <li>Training, progress and settings stay on your iPhone.</li>
+  <li>Training, progress, noted hands and settings stay on your iPhone.</li>
   <li>Only when you use the solver does the app send the poker situation to our server, together with a
     random installation identifier so the server can protect itself from overload.</li>
   <li>The identifier and your IP address are kept in memory only and deleted no later than one hour after
@@ -106,7 +110,8 @@ uns in der Regel keine Daten über dich vor. Schreib uns trotzdem gern an die ob
 <p>Norbert Homburg<br>Dodeshausweg 19<br>49099 Osnabrück, Germany<br>Email: pokerintelligenz@gmail.com</p>
 
 <h2>Data on your iPhone</h2>
-<p>Settings, training progress and hands to review are stored on your device only. We have no access to
+<p>Settings, training progress, hands to review and, under “Sessions”, the hands you note with buy-in
+and cash-out are stored on your device only. We have no access to
 them. Deleting the app deletes them. Calculator, trainer and learning cards work without internet.</p>
 
 <h2>Data sent to the server when you use the solver</h2>
@@ -121,8 +126,12 @@ them. Deleting the app deletes them. Calculator, trainer and learning cards work
 personal information. All traffic is encrypted (HTTPS).</p>
 
 <h2>How the server uses it</h2>
-<p>The poker situation is used only to calculate the answer. Finished solutions are kept in memory for a
-while so the same situation can be answered at once; they contain neither identifier nor IP address. The
+<p>The poker situation is used only to calculate the answer. Finished solutions are kept so the same
+situation can be answered at once: turn and river in memory for a while, flops permanently as part of a
+flop library. A stored solution holds positions, board, pot and stack and the strategy for all hands, but
+neither your cards nor the identifier or IP address, and cannot be linked to a person. The server log
+notes positions and board for each solve, without your cards, identifier or IP address; older entries are
+overwritten continuously. The
 identifier and IP address are used only to count solves in the last hour, so no single installation or
 address can overload the server. Both are held in memory only, deleted no later than one hour after the
 last solve (immediately when the server restarts), never written to logs, combined, analysed or shared.
